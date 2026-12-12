@@ -1,0 +1,7 @@
+username:root
+password:root
+compile:
+javac -cp ".;C:\Java2\mysql-connector-j-26.10.0.jar" Jdbc_Dept_CRUD.java
+
+run
+java -cp ".;C:\Java2\mysql-connector-j-26.10.0.jar" Jdbc_Dept_CRUD
